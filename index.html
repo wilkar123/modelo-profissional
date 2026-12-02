@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sua Marca · Modelo Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#inicio">Sua<span>Marca</span></a>
+<nav aria-label="Principal"><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#catalogo">Catálogo</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<!-- ===== CONTEÚDO DAS PÁGINAS ===== -->
+<main class="wrap">
+
+<!-- PÁGINA 1: INÍCIO (título, o que fazemos, galeria) -->
+<div class="page" id="p-inicio">
+<div class="hero">
+<div>
+<h1>O seu negócio, bem apresentado.</h1>
+<p class="lead">Mostramos o que faz, o que vende e como falar consigo. Tudo num site claro, rápido e fácil de usar no telemóvel.</p>
+<div class="row"><a class="btn" href="#catalogo">Ver catálogo</a><a class="btn ghost" href="#contacto">Pedir orçamento</a></div>
+</div>
+<div class="mosaic" aria-hidden="true"><i class="m1"></i><i class="m2"></i><i class="m3"></i><i class="m4"></i><i class="m5"></i><i class="m6"></i></div>
+</div>
+
+<section>
+<div class="head"><h2>O que fazemos</h2><p>Três coisas que os clientes procuram primeiro, explicadas sem rodeios.</p></div>
+<div class="cols c3">
+<div class="card"><div class="ico">✦</div><h3>Serviço principal</h3><p>Descreva aqui em duas linhas o que o cliente recebe e porque vale a pena.</p></div>
+<div class="card"><div class="ico">◆</div><h3>Produtos à medida</h3><p>Explique como adapta o que faz às necessidades de cada pessoa ou empresa.</p></div>
+<div class="card"><div class="ico">●</div><h3>Apoio depois da compra</h3><p>Diga como acompanha o cliente e quanto tempo demora a responder.</p></div>
+</div>
+</section>
+
+<section>
+<div class="head"><h2>Galeria</h2><p>Toque numa imagem para ver maior.</p></div>
+<div class="gal" id="gal"></div>
+</section>
+</div>
+
+<!-- PÁGINA 2: SOBRE -->
+<div class="page" id="p-sobre">
+<h1>Quem somos</h1>
+<p class="lead">Conte aqui a história da marca em poucas linhas: como começou, o que defende e o que a torna diferente.</p>
+<div class="cols c2">
+<div class="card"><h3>A nossa missão</h3><p>Uma frase simples sobre o que querem entregar aos clientes todos os dias.</p></div>
+<div class="card"><h3>Como trabalhamos</h3><p>Escuta, proposta clara, entrega no prazo e acompanhamento. Adapte aos seus passos reais.</p></div>
+</div>
+<section>
+<div class="head"><h2>Perguntas que nos fazem</h2></div>
+<div class="cols c2">
+<div class="card"><h3>Quanto tempo demora?</h3><p>Escreva o prazo habitual e o que pode alterá-lo.</p></div>
+<div class="card"><h3>Como posso pagar?</h3><p>Liste as formas de pagamento aceites.</p></div>
+</div>
+</section>
+</div>
+
+<!-- PÁGINA 3: CATÁLOGO (os produtos ficam no script.js) -->
+<div class="page" id="p-catalogo">
+<h1>Catálogo</h1>
+<p class="lead">Escolha o que lhe interessa e peça o preço diretamente no WhatsApp.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Categorias"></div>
+<div class="cols c3" id="items"></div>
+</div>
+
+<!-- PÁGINA 4: CONTACTO (formulário e dados de contacto) -->
+<div class="page" id="p-contacto">
+<h1>Fale connosco</h1>
+<p class="lead">Preencha o formulário e a mensagem segue para o nosso WhatsApp, pronta a enviar.</p>
+<div class="cols c2">
+<div class="card">
+<form id="f" novalidate>
+<div class="two">
+<label>Nome<input name="nome" autocomplete="name" required></label>
+<label>Telefone<input name="tel" type="tel" autocomplete="tel" required></label>
+</div>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Assunto<select name="assunto"><option>Pedir orçamento</option><option>Tirar uma dúvida</option><option>Fazer uma encomenda</option><option>Outro assunto</option></select></label>
+<label>Mensagem<textarea name="msg" required></textarea></label>
+<div class="err" id="err" role="alert"></div>
+<button class="btn wa" type="submit">Enviar pelo WhatsApp</button>
+<div class="ok" id="ok">Pronto. Abrimos o WhatsApp com a sua mensagem. Falta só tocar em enviar.</div>
+</form>
+</div>
+<div class="card">
+<h3>Outras formas de contacto</h3>
+<p>Segunda a sexta, das 9h às 18h.</p>
+<p style="margin-top:14px"><strong>WhatsApp:</strong> +000 900 000 000</p>
+<p><strong>Email:</strong> ola@suamarca.com</p>
+<p><strong>Morada:</strong> Rua Exemplo, 123</p>
+<div class="row" style="margin-top:18px"><a class="btn ghost" href="#" onclick="return false">Instagram</a><a class="btn ghost" href="#" onclick="return false">Facebook</a></div>
+</div>
+</div>
+</div>
+
+</main>
+
+<a class="float" id="wa" href="#" aria-label="Falar no WhatsApp" target="_blank" rel="noopener">✆</a>
+
+<dialog id="dlg"><div class="big" id="big"></div><div class="cap"><strong id="capt"></strong><button class="btn ghost" id="x">Fechar</button></div></dialog>
+
+<!-- RODAPÉ -->
+<footer><div class="wrap"><span>© 2026 Sua Marca</span><span>Site criado por Seu Nome</span></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
